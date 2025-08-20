@@ -1,0 +1,413 @@
+    *{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+
+
+.navbar{
+    height: 60px;
+    background-color:#345d46;
+    color: white;
+    display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+}
+
+
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+
+.logo{
+    background-image: url(amazon_logo.png);
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+}
+
+.border{
+    border: 1.5px solid transparent;
+}
+
+p:hover{
+    cursor: pointer;
+}
+
+.border:hover{
+    border: 1.5px solid white;
+    padding: 3.5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.s1{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+
+.s2{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+.nav-search{
+    display: flex;
+    background-color: purple;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+    justify-content: space-evenly;
+}
+
+.sa1{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color:orangered;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    margin-left: 2px;
+    cursor: progress;
+
+}
+
+.nav-search:hover{
+    border: 1.5px solid purple;
+}
+
+
+
+span{
+    font-size: 0.7rem;
+}
+.saf{
+    font-size: 0.85rem;
+    font-weight: bolder;
+}
+
+.nav-cart i{
+   font-size: 30px;
+}
+
+.nav-cart{
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.panel{
+    height: 40px;
+    background-color: #177245;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-ops p{
+    display: inline;
+    margin-left: 20px;
+    
+   
+}
+.panel-ops{
+    width: 90%;
+    font-size: 0.8rem;
+   
+}
+
+.hero-sectio{
+    background-image: url(Amazone\ background.jpg);
+    background-size: cover;
+    height: 350px;
+    display: flex;
+    
+}
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    
+    
+    
+}
+
+.box{
+    height: 360px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 2px 30px;
+    margin-top: 15px;
+    border-radius: 2px;
+    
+    
+   
+}
+
+.box-img{
+    height:160px;
+
+    background-size: contain;
+    padding: 50px;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 2px;
+    
+  
+}
+
+.box-img:hover{
+    transform: scale(1.1);
+    transition-duration: 0.4s;
+}
+
+
+.box-e{
+    height: 160px;
+    background-size: contain;
+    padding: 54px;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    margin-left: 23px;
+}
+.box-e:hover{
+    transform: scale(1.1);
+    transition-duration: 0.4s;
+}
+
+.box-imge{
+    height: 300px;
+    background-size: cove;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    border-radius: 2px;
+    
+  
+   
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+   
+
+}
+.box-content h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box-content p {
+    color: #007185;
+    
+}
+
+
+.safi{
+    background-size: cover;
+}
+
+img{
+    border-radius: 2px;
+    cursor: pointer;
+}
+p{
+    margin-right: 5px;
+}
+
+.shop-kh{
+    display: flex;
+    margin-top: 60px;
+   
+}
+
+.singin{
+    height: 120px;
+    border-top: 0.5px solid black;
+  
+}
+
+#bold{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+ button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 44%;
+    margin-top: 18px;
+    padding-left: 50px;
+   padding-right: 50px;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   border-radius: 20px;
+   border: none;
+   background-color: orange;
+   font-size: 13px;
+   font-family: sans-serif;
+   cursor: pointer;
+}
+.v{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25px;
+    font-size: 11px;
+    font-family: sans-serif;
+}
+
+.c{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    font-family: sans-serif;
+    margin-left: 2px;
+   
+}
+footer{
+    margin-top: 4px;
+}
+.icons{
+    font-size: 30px;
+    cursor: pointer;
+    border-bottom: 0.5px solid black;
+}
+
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot-panel2{
+    background-color:#222f3d;
+   height: 300px;
+   color: white;
+   display: flex;
+   justify-content: space-evenly;
+}
+
+ul {
+    display: block;
+    margin-top: 40px;
+    font-size: 16px;
+    
+}
+
+a{
+    display: block;
+    font-size: 14px;
+    font-family: sans-serif;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-panel3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    display: flex;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.safi-logo{
+    background-image: url(AFG.logo.png);
+    background-size: cover;
+    height: 38px;
+    width: 58px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+.pages{
+    display: flex;
+    font-size: 0.7rem;
+    justify-content: center;
+    text-align: center;
+    padding-top: 7px;
+    justify-content:space-evenly;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.copyright{
+    font-size: 0.7rem;
+    text-align: center;
+    margin-top: 25px;
+    margin-left: 6%;
+    font-family: sans-serif;
+}
+
+main{
+   border-top: 1px solid black;
+    height: 280px;
+
+}
+.h2{
+    
+    margin-left: 15px;
+}
+
+.holiday-specials{
+    display: flex; 
+
+}
+
+.product{
+    height: 200px;
+    width: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-left: 5px;
+    background-color: #e2e7e6;
+    margin-top: 20px;
+
+}
+.h2{
+margin-top: 15px;
+}
